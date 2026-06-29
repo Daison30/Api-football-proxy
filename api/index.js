@@ -1,7 +1,7 @@
 export default async function handler(req, res) {
   const { path = "" } = req.query;
 
-  const url = `https://v3.football.api-sports.io/${path}`;
+ const url = `https://v3.football.api-sports.io/${path}`;
 
   try {
     const response = await fetch(url, {
@@ -18,3 +18,22 @@ export default async function handler(req, res) {
     });
   }
 }
+  
+
+  
+
+  
+    
+      
+       
+      
+    
+
+    
+    
+  
+    
+      
+    
+ 
+
